@@ -141,10 +141,18 @@ export const userProfile: MockData = {
     { date: "Aug 2025", text: "This is to test our proposed E​xpShi‍eld!" },
     { date: "Jun 2025", text: "Our paper on leveraging LLMs for synthetic mobility data receives the best student paper award at IEEE MDM'25" },
     { date: "May 2025", text: "I will be interning at Oak Ridge National Laboratory this summer"},
-    { date: "May 2025", text: "Our work DuoLearn on mitigating membership inference attacks for LLMs is accepted at ACL'25 (Findings)" },
+    { date: "May 2025", text: "Our work DuoLearn on mitigating membership inference attacks for LLMs is accepted at ACL'25" },
     { date: "Aug 2024", text: "Presented our work on DP synthetic tabular generation using LLMs at TPDP'24" }
   ],
   papers: [
+    {
+      title: "Self-Evolving Private Evolution for Differentially Private Synthetic Text Generation",
+      authors: "Toan Tran, Zinan Lin, Olivera Kotevska, and Li Xiong",
+      description: "Self-evolving Private Evolution for DP synthetic text generation.",
+      venue: "ICLR'27",
+      link: "https://openreview.net/forum?id=ypbXXnLwRi",
+      linkText: "OpenReview",
+    },
     {
       title: "Automated Membership Inference Attacks: Discovering MIA Signal Computations using LLM Agents",
       authors: "Toan Tran, Olivera Kotevska, and Li Xiong",
@@ -166,7 +174,7 @@ export const userProfile: MockData = {
       title: "Tokens for Learning, Tokens for Unlearning: Mitigating Membership Inference Attacks in Large Language Models via Dual-Purpose Training",
       authors: "Toan Tran, Ruixuan Liu, and Li Xiong",
       description: "The first defense method against MIAs for LLMs without DP.",
-      venue: "ACL'25 (Findings)",
+      venue: "ACL'25",
       link: "https://arxiv.org/abs/2502.19726",
       linkText: "arXiv"
     },
