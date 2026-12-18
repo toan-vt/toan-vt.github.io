@@ -133,6 +133,7 @@ export const userProfile: MockData = {
   role: "PhD Student at Emory University, Google/ORNL Intern",
   about: "I am a PhD student in Computer Science at Emory University, advised by Dr. Li Xiong. I build scalable, privacy-preserving ML/LLM systems by developing new LLM training methods, differentially private synthetic data generation algorithms, and emerging agentic frameworks that advance secure and trustworthy AI.",
   updates: [
+    { date: "Dec 2026", text: "SelfEvo-PE got accepted to ICLR." },
     { date: "Aug 2026", text: "AutoMIA got accepted to TMLR."},
     { date: "Apr 2026", text: "Tab-PE got accepted to ICML." },
     { date: "Mar 2026", text: "Excited to demonstrate LLM Agents can explore MIAs with SOTA performance. [arXiv](https://arxiv.org/abs/2603.19375)" },
@@ -150,7 +151,7 @@ export const userProfile: MockData = {
       authors: "Toan Tran, Zinan Lin, Olivera Kotevska, and Li Xiong",
       description: "Self-evolving Private Evolution for DP synthetic text generation.",
       venue: "ICLR'27",
-      link: "https://openreview.net/forum?id=ypbXXnLwRi",
+      link: "https://openreview.net/pdf?id=ypbXXnLwRi",
       linkText: "OpenReview",
     },
     {
